@@ -8,3 +8,5 @@ label.pack()
 root.mainloop()
 
 def hello(): print("123")
+
+hello()
