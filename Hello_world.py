@@ -1,0 +1,23 @@
+print("Hello, world!") # This is my first python program.  Of course i started with hello world.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
